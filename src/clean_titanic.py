@@ -10,7 +10,7 @@ import os
 os.makedirs("outputs/figures", exist_ok=True)
 
 # 1. Load Dataset
-df = pd.read_csv("data/raw/train.csv")
+df = pd.read_csv("../data/raw/train.csv")
 
 print("First Five Rows:")
 print(df.head())
